@@ -1,0 +1,30 @@
+{
+    "name": "student/lab13-currency",
+    "description": "IT 2001 Lab 13: Currency Compass, a PHP exchange rate converter using Frankfurter.",
+    "type": "project",
+    "require": {
+        "php": ">=8.3",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.3.0"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}

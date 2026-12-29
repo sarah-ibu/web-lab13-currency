@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Currency Compass – Exchange Rate Converter</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand"><span class="brand-icon" aria-hidden="true">⇄</span> Currency Compass</div>
+        <span class="version">Version <span id="version">…</span></span>
+    </header>
+    <main class="container">
+        <div class="page-heading">
+            <p class="eyebrow">Currency converter</p>
+            <h1>Convert currencies.</h1>
+            <p>Use the latest reference exchange rates to calculate an amount in another currency.</p>
+        </div>
+
+        <section class="converter-card" aria-label="Currency converter">
+            <form id="converter">
+                <div class="field">
+                    <label for="amount">Amount</label>
+                    <input id="amount" name="amount" type="number" min="0" max="1000000" step="0.01" value="100" required>
+                </div>
+                <div class="currency-fields">
+                    <div class="field">
+                        <label for="base">From</label>
+                        <select name="base" id="base">
+                            <option value="EUR" selected>EUR – Euro</option>
+                            <option value="BAM">BAM – Convertible mark</option>
+                            <option value="USD">USD – US dollar</option>
+                            <option value="GBP">GBP – British pound</option>
+                            <option value="CHF">CHF – Swiss franc</option>
+                            <option value="JPY">JPY – Japanese yen</option>
+                            <option value="CAD">CAD – Canadian dollar</option>
+                        </select>
+                    </div>
+                    <button class="swap" id="swap" type="button" aria-label="Swap currencies" title="Swap currencies">⇄</button>
+                    <div class="field">
+                        <label for="quote">To</label>
+                        <select name="quote" id="quote">
+                            <option value="EUR">EUR – Euro</option>
+                            <option value="BAM" selected>BAM – Convertible mark</option>
+                            <option value="USD">USD – US dollar</option>
+                            <option value="GBP">GBP – British pound</option>
+                            <option value="CHF">CHF – Swiss franc</option>
+                            <option value="JPY">JPY – Japanese yen</option>
+                            <option value="CAD">CAD – Canadian dollar</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="convert" id="convert" type="submit">Convert</button>
+            </form>
+            <div class="result" id="result" aria-live="polite" aria-atomic="true">
+                <p class="result-label" id="result-label">Converted amount</p>
+                <p class="result-value" id="result-value">—</p>
+                <p class="result-rate" id="result-rate">Loading exchange rate…</p>
+                <p class="result-date" id="result-date"></p>
+            </div>
+        </section>
+        <footer>
+            <p>Data source: <a href="https://frankfurter.dev/" target="_blank" rel="noopener noreferrer">Frankfurter</a> · Reference rates; bank rates may differ.</p>
+        </footer>
+    </main>
+</body>
+</html>
