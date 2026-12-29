@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/sarah-ibu/web-lab13-currency/actions/workflows/ci.yml/badge.svg)](https://github.com/sarah-ibu/web-lab13-currency/actions/workflows/ci.yml)
 
-**Live:** REPLACE_WITH_RENDER_LIVE_URL
+**Live:** https://web-lab13-currency.onrender.com
 
 Currency Compass is a small currency converter built for IT 2001 – Web Programming Lab 13. It retrieves reference exchange rates from the public [Frankfurter v2 API](https://frankfurter.dev/) and converts an entered amount between seven supported currencies. No API key, account or database is needed.
 
@@ -31,5 +31,5 @@ GitHub Actions (`.github/workflows/ci.yml`) runs PHP syntax checks and PHPUnit o
 
 ## Red run (not deployed)
 
-- Failed CI run: REPLACE_WITH_FAILED_GITHUB_ACTIONS_RUN_URL
-- Live commit during the failed run: REPLACE_WITH_PREVIOUS_LIVE_SHA
+- Failed CI run: https://github.com/sarah-ibu/web-lab13-currency/actions/runs/52614940892
+- Live commit during the failed run: 2556700

@@ -17,7 +17,7 @@ class CurrencyTest extends TestCase
             'quote' => 'USD',
             'amount' => 80.0,
             'rate' => 1.125,
-            'converted' => 91.0,
+            'converted' => 90.0,
             'date' => '2026-12-18',
         ], Currency::summarize($raw, 'EUR', 'USD', 80.0));
     }
